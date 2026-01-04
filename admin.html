@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+if(localStorage.getItem("admin")!=="yes"){
+  location.href="login.html";
+}
+</script>
+
+<div class="admin">
+  <h2>Admin Panel</h2>
+  <input id="title" placeholder="Movie Title">
+  <input id="category" placeholder="Category (hindi/action)">
+  <input id="image" placeholder="Poster URL">
+  <input id="video" placeholder="YouTube EMBED URL">
+  <button onclick="addMovie()">Add Movie</button>
+</div>
+
+<h3 style="text-align:center">Movies</h3>
+<div id="adminList"></div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

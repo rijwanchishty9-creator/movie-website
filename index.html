@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MovieFlix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>🎬 MovieFlix</h2>
+  <input id="search" placeholder="Search..." onkeyup="searchMovies()">
+</header>
+
+<div class="categories">
+  <button onclick="filter('all')">All</button>
+  <button onclick="filter('hindi')">Hindi</button>
+  <button onclick="filter('action')">Action</button>
+</div>
+
+<main id="movieList"></main>
+
+<div id="player">
+  <iframe id="yt" width="80%" height="450" allowfullscreen></iframe>
+  <button onclick="closePlayer()">Close</button>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

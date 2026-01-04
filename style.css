@@ -1,0 +1,10 @@
+body{margin:0;background:#141414;color:white;font-family:Arial}
+header{display:flex;justify-content:space-between;padding:10px;background:black}
+input{padding:6px}
+.categories{text-align:center;padding:10px}
+.categories button{margin:5px}
+main{display:grid;grid-template-columns:repeat(auto-fill,180px);gap:15px;padding:15px}
+.movie-card img{width:100%;border-radius:8px}
+#player{display:none;position:fixed;inset:0;background:black;justify-content:center;align-items:center;flex-direction:column}
+.admin{max-width:400px;margin:auto;display:flex;flex-direction:column;gap:10px}
+@media(max-width:600px){iframe{height:240px;width:95%}}
